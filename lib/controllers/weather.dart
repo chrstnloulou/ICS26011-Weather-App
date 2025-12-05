@@ -42,13 +42,13 @@ class WeatherModel {
 
   String getMessage(int temp) {
     if (temp > 30) {
-      return 'It\'s really hot.';
+      return 'It\'s really hot';
     } else if (temp > 20) {
-      return 'It\'s warm.';
+      return 'It\'s warm';
     } else if (temp < 20) {
-      return 'It\'s cold.';
+      return 'It\'s cold';
     } else {
-      return 'It\'s really cold.';
+      return 'It\'s really cold';
     }
   }
 }
